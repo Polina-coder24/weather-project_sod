@@ -1,0 +1,7 @@
+latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation
+60.773285,28.714287,0.0,10800,Europe/Moscow,GMT+3
+
+time,temperature_2m_max (°C),temperature_2m_min (°C),temperature_2m_mean (°C)
+2025-12-23,-4.7,-7.6,-5.9
+2025-12-24,-0.6,-5.8,-2.5
+2025-12-25,4.9,-3.3,1.9
