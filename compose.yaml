@@ -1,0 +1,7 @@
+services:
+  clean:
+    build: .
+    volumes:
+      - ./data:/app/data:rw
+    environment:
+      - PYTHONUNBUFFERED=1
