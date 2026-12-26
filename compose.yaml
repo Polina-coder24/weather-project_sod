@@ -1,7 +1,10 @@
+# Готовый Docker-запуск. Менять файл обычно не требуется.
 services:
-  clean:
+  web:
     build: .
+    ports:
+      # Порт на вашем компьютере : порт внутри контейнера.
+      - "5000:5000"
     volumes:
-      - ./data:/app/data:rw
-    environment:
-      - PYTHONUNBUFFERED=1
+      # Ваш CSV доступен контейнеру только для чтения.
+      - ./data:/app/data:ro
